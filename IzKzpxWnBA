@@ -1,0 +1,17 @@
+```python
+import random
+
+def generate_random_string(length):
+    letters = 'abcdefghijklmnopqrstuvwxyz'
+    return ''.join(random.choice(letters) for i in range(length))
+
+random_num = random.randint(1, 100)
+random_string = generate_random_string(10)
+
+if random_num % 2 == 0:
+    print(f"Random number {random_num} is even")
+else:
+    print(f"Random number {random_num} is odd")
+
+print(f"Random string generated: {random_string}")
+```
